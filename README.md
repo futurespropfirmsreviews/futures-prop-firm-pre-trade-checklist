@@ -1,0 +1,1 @@
+# futures-prop-firm-pre-trade-checklist
